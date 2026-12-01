@@ -1,227 +1,572 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Data Pulse está chegando! Estamos construindo uma nova experiência para você.">
+    <meta name="description" content="Data Pulse: plataforma de Business Intelligence e análise de dados para transformar dados em informações estratégicas.">
 
-    <title>Data Pulse </title>
+    <meta name="theme-color" content="#092b50">
 
+    <title>Data Pulse | Inteligência de Dados</title>
+
+    <link rel="icon" href="assets/logo.png" type="image/png">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="assets/logo.png" type="image/png">
 
-
-    <!-- Fonte -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <main class="container">
+<div class="site-shell">
 
-        <!-- Elementos decorativos -->
-        <div class="circle circle-one"></div>
-        <div class="circle circle-two"></div>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
 
-        <!-- Cabeçalho -->
-        <header class="header">
+        <a href="#" class="brand">
+            <img src="assets/logo_sem_fundo.png" alt="Logo Data Pulse">
+        </a>
 
-            <img
-                src="assets/logo_sem_texto.png"
-                alt="Logo Data Pulse"
-                class="logo"
-            >
+        <nav class="side-nav">
 
-            <span class="status">
-                <span class="status-dot"></span>
-                EM DESENVOLVIMENTO...
+            <a href="#inicio" class="nav-link active">
+                <span class="nav-icon">⌂</span>
+                Dashboard
+            </a>
+
+            <a href="#como-funciona" class="nav-link">
+                <span class="nav-icon">▥</span>
+                Como Funciona
+            </a>
+
+            <a href="#solucoes" class="nav-link">
+                <span class="nav-icon">▱</span>
+                Soluções
+            </a>
+
+            <a href="#equipe" class="nav-link">
+                <span class="nav-icon">♧</span>
+                Nossa Equipe
+            </a>
+
+            <a href="#contato" class="nav-link">
+                <span class="nav-icon">✉</span>
+                Contato
+            </a>
+
+            <a href="#sobre" class="nav-link">
+                <span class="nav-icon">ⓘ</span>
+                Sobre
+            </a>
+
+        </nav>
+
+        <div class="sidebar-promo">
+
+            <span class="promo-mark">▥</span>
+            <strong>DataPulse</strong>
+
+            <p>
+                Transforme dados em decisões.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+    <div class="page">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <a href="#" class="topbar-brand">
+                DataPulse
+            </a>
+
+            <span class="topbar-caption">
+                INTELIGÊNCIA DE DADOS
             </span>
 
         </header>
 
 
-        <!-- Conteúdo principal -->
-        <section class="hero">
+        <main>
 
-            <div class="hero-content">
+            <!-- HERO -->
+            <section class="hero section-wrap" id="inicio">
 
-                <span class="tag">
-                    <span class="tag-icon">✦</span>
-                    UMA NOVA EXPERIÊNCIA ESTÁ CHEGANDO
-                </span>
+                <div class="hero-copy reveal">
 
-                <h1>
-                    Estamos construindo
-                    algo <span>incrível.</span>
-                </h1>
+                    <span class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        DATA PULSE
+                    </span>
 
-                <p class="description">
+                    <h1>
+                        DataPulse: solução inteligente em
+                        <span>análise de dados.</span>
+                    </h1>
 
-                    Estamos trabalhando para
-                    trazer o Data Pulse ao mundo.
+                    <p class="hero-description">
+                        Transforme informações em insights estratégicos,
+                        acompanhe indicadores de desempenho e tome
+                        decisões com mais segurança e agilidade.
+                    </p>
 
-                    Nossa plataforma está sendo preparada para
-                    que você tenha a melhor experiência possível.
-                </p>
+                    <div class="hero-actions">
 
-                <div class="construction-info">
+                        <a class="button button-primary" href="#">
+                            Acessar a plataforma
+                            <span>↗</span>
+                        </a>
 
-                    <div class="info-icon">
-                        <span>⚒</span>
+                        <a class="button button-secondary" href="#">
+                            Ver como funciona
+                            <span>▷</span>
+                        </a>
+
                     </div>
 
-                    <div>
-                        <h3>Obras em andamento!</h3>
+                    <div class="hero-note">
+                        <span class="note-dot"></span>
+                        Dados organizados. Decisões mais inteligentes.
+                    </div>
+
+                </div>
+
+
+                <!-- ILUSTRAÇÃO DO DASHBOARD -->
+                <div class="hero-art reveal">
+
+                    <div class="art-glow"></div>
+
+                    <div class="laptop">
+
+                        <div class="laptop-screen">
+
+                            <div class="screen-sidebar">
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                            </div>
+
+                            <div class="screen-content">
+
+                                <div class="screen-heading">
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="mini-panels">
+
+                                    <div class="mini-panel bars">
+                                        <b></b><b></b><b></b>
+                                        <b></b><b></b><b></b>
+                                    </div>
+
+                                    <div class="mini-panel donut">
+                                        <span></span>
+                                    </div>
+
+                                    <div class="mini-panel line-panel">
+                                        <svg viewBox="0 0 220 90">
+                                            <path d="M5 72 C35 60 42 66 64 48 S102 55 124 34 S166 45 184 20 S205 26 216 8"/>
+                                        </svg>
+                                    </div>
+
+                                    <div class="mini-panel metrics">
+                                        <i></i>
+                                        <i></i>
+                                        <i></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="laptop-base"></div>
+
+                    </div>
+
+                    <div class="art-label">
+
+                        <span class="label-icon">✦</span>
+
+                        <span>
+                            <strong>Data Pulse</strong>
+                            <small>Informação que gera valor</small>
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SOBRE O SISTEMA -->
+            <section class="about-section section-wrap" id="sobre">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        SOBRE O SISTEMA
+                    </span>
+
+                    <h2>
+                        Dados que fazem
+                        <span>sentido.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <article class="about-copy reveal">
 
                         <p>
-                            Nossa equipe está trabalhando para
-                            construir algo extraordinário.
+                            O Data Pulse será uma plataforma de
+                            <strong>Business Intelligence (BI) e análise de dados</strong>
+                            que permite às empresas centralizar informações
+                            de diferentes fontes, acompanhar indicadores de
+                            desempenho e identificar oportunidades de melhoria
+                            por meio de dashboards interativos e análises
+                            automatizadas.
                         </p>
-                    </div>
+
+                        <p>
+                            A proposta é transformar dados brutos em
+                            informações estratégicas, facilitando a tomada
+                            de decisões e o monitoramento operacional.
+                        </p>
+
+                    </article>
+
+
+                    <aside class="benefits-card reveal">
+
+                        <h3>Principais benefícios</h3>
+
+                        <ul>
+
+                            <li>
+                                <span>✓</span>
+                                Visão integrada das informações
+                            </li>
+
+                            <li>
+                                <span>✓</span>
+                                Acompanhamento de indicadores
+                            </li>
+
+                            <li>
+                                <span>✓</span>
+                                Identificação de oportunidades
+                            </li>
+
+                            <li>
+                                <span>✓</span>
+                                Análises mais organizadas
+                            </li>
+
+                            <li>
+                                <span>✓</span>
+                                Apoio à tomada de decisões
+                            </li>
+
+                        </ul>
+
+                    </aside>
 
                 </div>
 
-                <!-- Progresso ilustrativo -->
-                <div class="progress-area">
-
-                    <div class="progress-text">
-                        <span>Construindo o futuro</span>
-                        <span>Em breve</span>
-                    </div>
-
-                    <div class="progress-bar">
-                        <div class="progress-fill"></div>
-                    </div>
-
-                </div>
-
-                <div class="footer-message">
-                    <span class="pulse-dot"></span>
-                    Prepare-se. O Data Pulse está chegando.
-                </div>
-
-            </div>
+            </section>
 
 
-            <!-- Ilustração -->
-            <div class="hero-visual">
+            <!-- SOLUÇÕES -->
+            <section class="features-section section-wrap" id="solucoes">
 
-                <div class="visual-card">
+                <div class="section-heading centered reveal">
 
-                    <div class="visual-top">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
+                    <span class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        NOSSAS SOLUÇÕES
+                        <span class="eyebrow-line"></span>
+                    </span>
 
-                    <div class="building-scene">
+                    <h2>
+                        Uma visão completa dos seus dados
+                    </h2>
 
-                        <!-- Sol -->
-                        <div class="sun"></div>
-
-                        <!-- Nuvens -->
-                        <div class="cloud cloud-one"></div>
-                        <div class="cloud cloud-two"></div>
-
-                        <!-- Guindaste -->
-                        <div class="crane">
-
-                            <div class="crane-tower"></div>
-
-                            <div class="crane-arm"></div>
-
-                            <div class="crane-cable"></div>
-
-                        </div>
-
-                        <!-- Prédio -->
-                        <div class="building">
-
-                            <div class="building-top"></div>
-
-                            <div class="building-floor">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-
-                            <div class="building-floor">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-
-                            <div class="building-floor">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-
-                            <div class="building-floor">
-                                <span></span>
-                                <span></span>
-                                <span></span>
-                            </div>
-
-                        </div>
-
-                        <!-- Chão -->
-                        <div class="ground"></div>
-
-                    </div>
-
-                    <div class="visual-caption">
-
-                        <div class="caption-icon">✦</div>
-
-                        <div>
-                            <strong>Data Pulse</strong>
-                            <p>Inovação e engenhosidade.</p>
-                        </div>
-
-                    </div>
+                    <p>
+                        Recursos pensados para transformar dados
+                        em conhecimento útil.
+                    </p>
 
                 </div>
 
-                <div class="floating-card floating-top">
-                    <span>🚧</span>
-                    Projeto em construção
+
+                <div class="feature-grid">
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-icon">▥</div>
+
+                        <h3>BI e Dashboards</h3>
+
+                        <p>
+                            Visualize indicadores e acompanhe
+                            resultados em painéis interativos.
+                        </p>
+
+                    </article>
+
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-icon">▤</div>
+
+                        <h3>Tratamento de Dados</h3>
+
+                        <p>
+                            Organize, padronize e prepare informações
+                            para análises consistentes.
+                        </p>
+
+                    </article>
+
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-icon">⌁</div>
+
+                        <h3>Análises Inteligentes</h3>
+
+                        <p>
+                            Explore tendências, identifique padrões
+                            e encontre oportunidades.
+                        </p>
+
+                    </article>
+
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-icon">ϟ</div>
+
+                        <h3>Decisões Mais Rápidas</h3>
+
+                        <p>
+                            Tenha informações mais claras para apoiar
+                            decisões estratégicas.
+                        </p>
+
+                    </article>
+
                 </div>
 
-                <div class="floating-card floating-bottom">
-                    <span class="check-icon">✓</span>
-                    Novidades em breve
+            </section>
+
+
+            <!-- COMO FUNCIONA -->
+            <section class="how-section section-wrap" id="como-funciona">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        COMO FUNCIONA
+                    </span>
+
+                    <h2>
+                        Do dado à
+                        <span>decisão.</span>
+                    </h2>
+
+                    <p>
+                        Um fluxo organizado para transformar
+                        informações em resultados.
+                    </p>
+
                 </div>
 
-            </div>
 
-        </section>
+                <div class="steps-grid">
+
+                    <article class="step-card reveal">
+
+                        <span class="step-number">01</span>
+
+                        <h3>Centralização</h3>
+
+                        <p>
+                            Reúna informações provenientes
+                            de diferentes fontes de dados.
+                        </p>
+
+                    </article>
 
 
-        <!-- Rodapé -->
+                    <article class="step-card reveal">
+
+                        <span class="step-number">02</span>
+
+                        <h3>Organização</h3>
+
+                        <p>
+                            Prepare e estruture os dados
+                            para garantir consistência.
+                        </p>
+
+                    </article>
+
+
+                    <article class="step-card reveal">
+
+                        <span class="step-number">03</span>
+
+                        <h3>Análise</h3>
+
+                        <p>
+                            Acompanhe indicadores, tendências
+                            e oportunidades de melhoria.
+                        </p>
+
+                    </article>
+
+
+                    <article class="step-card reveal">
+
+                        <span class="step-number">04</span>
+
+                        <h3>Decisão</h3>
+
+                        <p>
+                            Utilize as informações para orientar
+                            ações e prioridades.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- EQUIPE -->
+            <section class="team-section section-wrap" id="equipe">
+
+                <div class="team-banner reveal">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            QUEM ESTÁ POR TRÁS
+                        </span>
+
+                        <h2>
+                            Tecnologia construída em equipe.
+                        </h2>
+
+                        <p>
+                            Conheça as pessoas envolvidas
+                            no desenvolvimento do Data Pulse.
+                        </p>
+
+                    </div>
+
+                    <img
+                        src="img/foto_grupo.png"
+                        alt="Equipe responsável pelo Data Pulse"
+                        loading="lazy"
+                    >
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTATO -->
+            <section class="contact-section section-wrap" id="contato">
+
+                <div class="contact-card reveal">
+
+                    <span class="eyebrow">
+                        FALE CONOSCO
+                    </span>
+
+                    <h2>
+                        Vamos transformar dados em decisões?
+                    </h2>
+
+                    <p>
+                        Entre em contato para saber mais
+                        sobre a proposta do Data Pulse.
+                    </p>
+
+                    <a class="button button-light" href="#">
+                        Entre em contato
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- RODAPÉ -->
         <footer class="footer">
 
-            <p>
-                © 2026 Data Pulse. Todos os direitos reservados.
-            </p>
+            <div class="footer-brand">
 
-            <p class="footer-right">
-                Inovação e engenhosidade.
-                <span>♥</span>
+                <img
+                    src="assets/logo_sem_fundo.png"
+                    alt="Logo Data Pulse"
+                    loading="lazy"
+                >
+
+                <p>
+                    Seus dados, melhores decisões.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#solucoes">Soluções</a>
+                <a href="#contato">Contato</a>
+
+            </div>
+
+
+            <p class="copyright">
+                © <span id="current-year">2026</span>
+                Data Pulse. Todos os direitos reservados.
             </p>
 
         </footer>
 
-    </main>
+    </div>
+
+</div>
 
 </body>
 </html>
