@@ -1,0 +1,3 @@
+O Data Pulse será uma plataforma de Business Intelligence (BI) e análise de dados que permite às empresas centralizar informações de diferentes fontes, acompanhar indicadores de desempenho e identificar oportunidades de melhoria por meio de dashboards interativos e análises automatizadas.
+
+A proposta é transformar dados brutos em informações estratégicas, facilitando a tomada de decisões e o monitoramento operacional.
