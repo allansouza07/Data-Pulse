@@ -37,13 +37,13 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="profile-intro">
 
                 <span class="profile-kicker">
-                    EQUIPE DATAPULSE
+                    ${dados.cargo}
                 </span>
 
                 <h1>${dados.nome}</h1>
 
                 <span class="profile-role">
-                    Integrante DataPulse
+                    
                 </span>
 
                 <div class="profile-socials">
@@ -71,8 +71,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 </p>
 
                 <p>
-                    <strong>Projeto</strong>
-                    <span>DataPulse</span>
+                    <strong>Idade</strong>
+                    <span>${dados.idade}</span>
                 </p>
 
             </div>
@@ -121,8 +121,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     <span class="panel-icon">◎</span>
 
                     <div>
-                        <h2>Sobre mim</h2>
-                        <p>Conheça um pouco da minha história.</p>
+                        <h2>Biografia</h2>
+                        <p>Conheça um pouco de sua história.</p>
                     </div>
 
                 </div>
@@ -135,7 +135,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
                     <span class="panel-icon">♡</span>
 
-                    <h2>Minhas paixões</h2>
+                    <h2>Paixões</h2>
 
                 </div>
 
@@ -160,10 +160,10 @@ document.addEventListener("DOMContentLoaded", () => {
                     <span class="panel-icon">▱</span>
 
                     <div>
-                        <h2>Minha Stack</h2>
+                        <h2>Stack</h2>
                         <p>
                             Tecnologias, ferramentas e conhecimentos
-                            que fazem parte da minha formação.
+                            que fazem parte de sua formação.
                         </p>
                     </div>
 
