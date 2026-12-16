@@ -39,6 +39,25 @@ a {
 .site-shell {
     min-height: 100vh;
 }
+/* barra de rolagem */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+
+::-webkit-scrollbar-track {
+    background: #686f97;
+}
+
+
+::-webkit-scrollbar-thumb {
+    background: #1f2b61;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #100644;
+}
 
 
 /* SIDEBAR */

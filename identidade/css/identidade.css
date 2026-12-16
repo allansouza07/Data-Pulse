@@ -1,0 +1,480 @@
+
+/* ==========================================
+   IDENTIDADE DATAPULSE
+   ========================================== */
+
+
+/* barra de rolagem */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+
+::-webkit-scrollbar-track {
+    background: #686f97;
+}
+
+
+::-webkit-scrollbar-thumb {
+    background: #1f2b61;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #100644;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+.identidade-page {
+    min-width: 0;
+    width: 80%;
+    overflow-x: hidden;
+}
+
+.identidade-container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 25px 3%;
+    color: #102b59;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.identidade-container * {
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   CABEÇALHO
+   ========================================== */
+
+.identidade-header {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 25px;
+}
+
+.header-texto h1 {
+    color: #102e64;
+    font-size: clamp(30px, 3.2vw, 52px);
+    font-weight: 800;
+    line-height: 1.12;
+    margin: 0;
+}
+
+.titulo-destaque {
+    width: 80px;
+    height: 9px;
+    background: #0788ed;
+    border-radius: 20px;
+    margin: 17px 0;
+}
+
+.header-texto p {
+    color: #343b49;
+    font-size: 18px;
+    line-height: 1.4;
+    max-width: 600px;
+    margin: 0;
+}
+
+.header-imagem {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    border-radius: 17px;
+}
+
+.header-imagem img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* ==========================================
+   MISSÃO, VISÃO E VALORES
+   ========================================== */
+
+.identidade-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.3fr;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.identidade-card {
+    background: #fff;
+    border: 1px solid #dce1e8;
+    border-bottom: 4px solid #0788ed;
+    border-radius: 17px;
+    padding: 20px 22px;
+    min-width: 0;
+    min-height: 225px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.025);
+}
+
+.card-titulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 13px;
+}
+
+.card-icone {
+    width: 65px;
+    height: 55px;
+    flex-shrink: 0;
+    background: #dceeff;
+    color: #0756a5;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-icone span {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.card-titulo h2 {
+    color: #102e64;
+    font-size: 26px;
+    margin: 0;
+    font-weight: 800;
+}
+
+.identidade-card > p {
+    color: #202735;
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+
+/* ==========================================
+   LISTA DE VALORES
+   ========================================== */
+
+.valores-lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.valores-lista li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 7px;
+    color: #202735;
+    font-size: 13.5px;
+    line-height: 1.35;
+}
+
+.valores-lista li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 17px;
+    height: 17px;
+    background: #0788ed;
+    color: white;
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ==========================================
+   TÍTULO SWOT
+   ========================================== */
+
+.swot-section {
+    margin-top: 25px;
+}
+
+.swot-heading {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 25px 10px 18px;
+}
+
+.swot-heading span {
+    height: 1px;
+    background: #8ab5dc;
+    flex: 1;
+}
+
+.swot-heading h2 {
+    color: #102e64;
+    font-size: 29px;
+    font-weight: 800;
+    white-space: nowrap;
+    margin: 0;
+}
+
+
+/* ==========================================
+   GRID SWOT
+   ========================================== */
+
+.swot-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 18px;
+}
+
+.swot-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 18px 23px;
+    border-radius: 17px;
+    min-height: 145px;
+    min-width: 0;
+}
+
+.swot-letra {
+    width: 66px;
+    height: 57px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 39px;
+    font-weight: 800;
+}
+
+.swot-conteudo {
+    min-width: 0;
+}
+
+.swot-conteudo h3 {
+    font-size: 18px;
+    margin: 0 0 7px;
+    font-weight: 800;
+}
+
+.swot-conteudo ul {
+    padding-left: 21px;
+    margin: 0;
+    color: #202735;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+
+/* ==========================================
+   FORÇAS - VERDE
+   ========================================== */
+
+.swot-forcas {
+    background: #e8f7eb;
+}
+
+.swot-forcas .swot-letra {
+    background: #c9efd0;
+    color: #075b2c;
+}
+
+.swot-forcas h3 {
+    color: #075b2c;
+}
+
+
+/* ==========================================
+   FRAQUEZAS - VERMELHO
+   ========================================== */
+
+.swot-fraquezas {
+    background: #fcecef;
+}
+
+.swot-fraquezas .swot-letra {
+    background: #f8d5dc;
+    color: #8c1422;
+}
+
+.swot-fraquezas h3 {
+    color: #8c1422;
+}
+
+
+/* ==========================================
+   OPORTUNIDADES - AZUL
+   ========================================== */
+
+.swot-oportunidades {
+    background: #e2f1ff;
+}
+
+.swot-oportunidades .swot-letra {
+    background: #c4e4ff;
+    color: #073c82;
+}
+
+.swot-oportunidades h3 {
+    color: #073c82;
+}
+
+
+/* ==========================================
+   AMEAÇAS - AMARELO
+   ========================================== */
+
+.swot-ameacas {
+    background: #fff2d9;
+}
+
+.swot-ameacas .swot-letra {
+    background: #ffe2a0;
+    color: #754400;
+}
+
+.swot-ameacas h3 {
+    color: #754400;
+}
+
+
+/* ==========================================
+   RODAPÉ
+   ========================================== */
+
+.identidade-footer {
+    border-top: 1px solid #e4e8ed;
+    padding-top: 20px;
+    margin-top: 35px;
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE - TABLETS
+   ========================================== */
+
+@media (max-width: 1100px) {
+
+    .identidade-header {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 20px;
+    }
+
+    .identidade-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .valores-card {
+        grid-column: 1 / -1;
+    }
+
+    .valores-lista {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px 15px;
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE - CELULARES
+   ========================================== */
+
+@media (max-width: 750px) {
+
+    .identidade-container {
+        padding: 22px 16px;
+    }
+
+    .identidade-header {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .header-texto h1 {
+        font-size: 32px;
+    }
+
+    .header-texto p {
+        font-size: 16px;
+    }
+
+    .header-imagem {
+        height: 220px;
+    }
+
+    .identidade-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .valores-card {
+        grid-column: auto;
+    }
+
+    .valores-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .swot-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .swot-heading {
+        gap: 12px;
+    }
+
+    .swot-heading h2 {
+        font-size: 22px;
+    }
+
+    .swot-card {
+        gap: 16px;
+        padding: 18px;
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE - TELAS PEQUENAS
+   ========================================== */
+
+@media (max-width: 420px) {
+
+    .header-texto h1 {
+        font-size: 28px;
+    }
+
+    .swot-card {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .swot-letra {
+        width: 55px;
+        height: 50px;
+        font-size: 32px;
+    }
+
+    .swot-conteudo h3 {
+        font-size: 17px;
+    }
+
+}
