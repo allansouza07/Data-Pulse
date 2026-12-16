@@ -78,8 +78,8 @@ a {
 
 .side-nav {
     display: grid;
-    gap: 7px;
-    margin-top: 22px;
+    gap: 4px;
+    margin-top: 12px;
 }
 
 .nav-link {
