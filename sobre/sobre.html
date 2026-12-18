@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre | DataPulse</title>
+  <!-- Ajuste o caminho para o CSS global do repo, se o nome/pasta for outro -->
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="sobre.css" />
+</head>
+<body class="profile-body perfil-azul">
+  <!-- Se o repo usar um wrapper/menu próprio no style.css, troque este bloco pelo HTML de um perfil -->
+ <aside class="sidebar">
+
+        <a href="../index.html" class="brand">
+            <img
+                src="../assets/logo_sem_fundo.png"
+                alt="Logo DataPulse"
+            >
+        </a>
+
+        <nav class="side-nav">
+
+            <a href="" class="nav-link">
+                <span class="nav-icon"></span>
+                Dashboard
+            </a>
+
+            <a href="" class="nav-link">
+                <span class="nav-icon"></span>
+                Como Funciona
+            </a>
+
+            <a href="" class="nav-link">
+                <span class="nav-icon"></span>
+                Soluções
+            </a>
+
+            <a href="../index.html" class="nav-link">
+                <span class="nav-icon"></span>
+                Nossa Equipe
+            </a>
+
+            <a href="../identidade/identidade.html" class="nav-link">
+                <span class="nav-icon"></span>
+                Identidade
+            </a>
+
+            <a href="" class="nav-link active" aria-current="page">
+                <span class="nav-icon"></span>
+                Contato
+            </a>
+
+            <a href="" class="nav-link">
+                <span class="nav-icon"></span>
+                Sobre
+            </a>
+
+        </nav>
+
+        <div class="sidebar-promo">
+
+            <span class="promo-mark">▥</span>
+            <strong>DataPulse</strong>
+
+            <p>
+                Transforme dados em decisões.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+  <main class="profile-main">
+    <div class="profile-breadcrumb">
+      <a href="../index.html">Início</a>
+      <span>/</span>
+      <span>Sobre</span>
+    </div>
+
+    <section class="profile-hero">
+      <img
+        class="profile-photo"
+        src="../assets/datapulse-sobre.png"
+        alt="DataPulse"
+      />
+
+      <div class="profile-intro">
+        <span class="profile-kicker">PROJETO &amp; PLATAFORMA</span>
+        <h1>DataPulse</h1>
+        <span class="profile-role">Inteligência em Dados &amp; BI</span>
+
+        <div class="profile-socials">
+          <a href="../index.html">Dashboard</a>
+          <a href="../identidade/identidade.html">Identidade</a>
+          <a href="../perfis/index.html">Equipe</a>
+        </div>
+      </div>
+
+      <div class="profile-facts">
+        <p><strong>Entrada</strong><span>CSV, Excel e bases estruturadas</span></p>
+        <p><strong>Saída</strong><span>Dashboards, KPIs e JSON/REST</span></p>
+        <p><strong>Foco</strong><span>Decisões rápidas e rastreáveis</span></p>
+      </div>
+    </section>
+
+    <div class="profile-tabs">
+      <a href="#visao" class="active" data-tab="visao">Visão Geral</a>
+      <a href="#stack" data-tab="stack">Arquitetura &amp; Stack</a>
+    </div>
+
+    <section id="visao" class="profile-panel">
+      <div class="panel-heading">
+        <span class="panel-icon">◈</span>
+        <div>
+          <h2>Sobre o DataPulse</h2>
+          <p>Contexto, proposta e pilares do projeto</p>
+        </div>
+      </div>
+
+      <div class="bio-copy">
+        <p>
+          O DataPulse organiza dados operacionais e financeiros em painéis claros,
+          reduzindo o tempo gasto entre importar planilhas e apresentar indicadores.
+        </p>
+        <p>
+          A proposta combina leitura padronizada, visualização direta e prévia de dados
+          estruturados para apoiar equipes técnicas e de gestão.
+        </p>
+      </div>
+
+      <div class="passion-heading">
+        <span class="panel-icon">❖</span>
+        <div>
+          <h2>Pilares do Projeto</h2>
+        </div>
+      </div>
+
+      <div class="passion-grid">
+        <div class="passion-card">
+          <span class="passion-icon">📥</span>
+          <span>Importação CSV &amp; Excel</span>
+        </div>
+        <div class="passion-card">
+          <span class="passion-icon">📊</span>
+          <span>KPIs Automatizados</span>
+        </div>
+        <div class="passion-card">
+          <span class="passion-icon">🔌</span>
+          <span>Prévia JSON / REST</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="profile-panel" hidden>
+      <div class="panel-heading">
+        <span class="panel-icon">⚙</span>
+        <div>
+          <h2>Arquitetura &amp; Stack</h2>
+          <p>Camadas técnicas do ecossistema</p>
+        </div>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-category">
+          <h3>Dados &amp; Ingestão</h3>
+          <div class="stack-items">
+            <span class="stack-item">CSV</span>
+            <span class="stack-item">Excel</span>
+            <span class="stack-item">SQL</span>
+            <span class="stack-item">JSON / REST</span>
+          </div>
+        </div>
+        <div class="stack-category">
+          <h3>Aplicação &amp; Interface</h3>
+          <div class="stack-items">
+            <span class="stack-item">HTML5</span>
+            <span class="stack-item">CSS3</span>
+            <span class="stack-item">JavaScript</span>
+            <span class="stack-item">Python / PHP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const tabs = document.querySelectorAll('.profile-tabs a[data-tab]');
+    const panels = document.querySelectorAll('.profile-panel');
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', (e) => {
+        e.preventDefault();
+        const id = tab.dataset.tab;
+        tabs.forEach((t) => t.classList.toggle('active', t === tab));
+        panels.forEach((p) => { p.hidden = p.id !== id; });
+      });
+    });
+  </script>
+</body>
+</html>
