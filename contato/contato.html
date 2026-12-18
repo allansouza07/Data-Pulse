@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Entre em contato com a equipe DataPulse.">
+    <meta name="theme-color" content="#092b50">
+
+    <title>Contato | DataPulse</title>
+
+    <link rel="icon" href="../assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="css/contato.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <script src="../js/script.js" defer></script>
+    <script src="js/contato.js" defer></script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+
+    <script src="../js/contato.js" defer></script>
+</head>
+
+<body>
+
+<div class="site-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="../index.html" class="brand">
+            <img
+                src="../assets/logo_sem_fundo.png"
+                alt="Logo DataPulse"
+            >
+        </a>
+
+        <nav class="side-nav">
+
+            <a href="" class="nav-link">
+                <span class="nav-icon"></span>
+                Dashboard
+            </a>
+
+            <a href="" class="nav-link">
+                <span class="nav-icon"></span>
+                Como Funciona
+            </a>
+
+            <a href="" class="nav-link">
+                <span class="nav-icon"></span>
+                Soluções
+            </a>
+
+            <a href="../index.html" class="nav-link">
+                <span class="nav-icon"></span>
+                Nossa Equipe
+            </a>
+
+            <a href="../identidade/identidade.html" class="nav-link">
+                <span class="nav-icon"></span>
+                Identidade
+            </a>
+
+            <a href="" class="nav-link active" aria-current="page">
+                <span class="nav-icon"></span>
+                Contato
+            </a>
+
+            <a href="" class="nav-link">
+                <span class="nav-icon"></span>
+                Sobre
+            </a>
+
+        </nav>
+
+        <div class="sidebar-promo">
+
+            <span class="promo-mark">▥</span>
+            <strong>DataPulse</strong>
+
+            <p>
+                Transforme dados em decisões.
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="page">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <a href="" class="topbar-brand">
+                DataPulse
+            </a>
+
+            <span class="topbar-caption">
+                INTELIGÊNCIA DE DADOS
+            </span>
+
+        </header>
+
+        <main class="contact-main">
+
+            <!-- APRESENTAÇÃO -->
+            <section class="contact-hero section-wrap">
+
+                <div class="contact-hero-copy reveal">
+
+                    <span class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        FALE COM A GENTE
+                    </span>
+
+                    <h1>
+                        Vamos <span>conversar?</span>
+                    </h1>
+
+                    <p>
+                        Escolha a melhor forma de falar com a DataPulse.
+                        Estamos prontos para ouvir suas ideias, dúvidas
+                        e oportunidades de parceria.
+                    </p>
+
+                </div>
+
+                <div class="contact-hero-art reveal">
+
+                    <div class="chat-bubble bubble-main">
+                        <span>•••</span>
+                    </div>
+
+                    <div class="chat-bubble bubble-secondary">
+                        <span>•••</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- FORMULÁRIO -->
+            <section class="contact-form-section section-wrap">
+
+                <div class="contact-form-card reveal">
+
+                    <div class="contact-form-heading">
+
+                        <div class="form-icon">
+                            ✉
+                        </div>
+
+                        <div>
+                            <h2>Formulário de contato</h2>
+
+                            <p>
+                                Envie uma mensagem diretamente
+                                para nossa equipe.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <form id="contact-form">
+
+                        <div class="form-grid">
+
+                            <!-- NOME -->
+                            <div class="form-group">
+
+                                <label for="nome">
+                                    Nome completo <span>*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nome"
+                                    name="nome"
+                                    placeholder="Digite seu nome"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="form-group">
+
+                                <label for="email">
+                                    E-mail <span>*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Digite seu e-mail"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                            </div>
+
+                            <!-- ASSUNTO -->
+                            <div class="form-group form-full">
+
+                                <label for="assunto">
+                                    Assunto <span>*</span>
+                                </label>
+
+                                <select
+                                    id="assunto"
+                                    name="assunto"
+                                    required
+                                >
+
+                                    <option value="" disabled selected>
+                                        Selecione um assunto
+                                    </option>
+
+                                    <option value="Duvida">
+                                        Dúvida
+                                    </option>
+
+                                    <option value="Parceria">
+                                        Proposta de parceria
+                                    </option>
+
+                                    <option value="Informacoes">
+                                        Informações sobre a DataPulse
+                                    </option>
+
+                                    <option value="Suporte">
+                                        Suporte
+                                    </option>
+
+                                    <option value="Outros">
+                                        Outros assuntos
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- MENSAGEM -->
+                            <div class="form-group form-full">
+
+                                <label for="mensagem">
+                                    Mensagem <span>*</span>
+                                </label>
+
+                                <textarea
+                                    id="mensagem"
+                                    name="mensagem"
+                                    placeholder="Digite sua mensagem aqui..."
+                                    rows="6"
+                                    required
+                                ></textarea>
+
+                            </div>
+
+                        </div>
+
+                        <!-- BOTÃO -->
+                        <button
+                            type="submit"
+                            class="contact-submit"
+                        >
+
+                            <span>➤</span>
+                            Enviar mensagem
+
+                        </button>
+
+                        <p
+                            class="form-feedback"
+                            id="form-feedback"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+            <!-- OUTRAS FORMAS DE CONTATO -->
+            <section class="contact-options section-wrap">
+
+                <article class="social-card instagram-card reveal">
+
+                    <div class="social-icon instagram-icon">
+                        <span>◎</span>
+                    </div>
+
+                    <div class="social-info">
+
+                        <h2>Instagram</h2>
+
+                        <p>
+                            Acompanhe nossos projetos, bastidores
+                            e novidades da DataPulse.
+                        </p>
+
+                    </div>
+
+                    <a
+                        href="https://www.instagram.com/allansouzagg/"
+                        class="social-button instagram-button"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Acessar Instagram
+                        <span>↗</span>
+                    </a>
+
+                </article>
+
+                <article class="social-card whatsapp-card reveal">
+
+                    <div class="social-icon whatsapp-icon">
+                        <span>◉</span>
+                    </div>
+
+                    <div class="social-info">
+
+                        <h2>WhatsApp</h2>
+
+                        <p>
+                            Fale diretamente com nossa equipe
+                            de forma rápida e prática.
+                        </p>
+
+                    </div>
+
+                    <a
+                        href="https://wa.me/5511944742984?text=Entre%20em%20contato%20comigo"
+                        class="social-button whatsapp-button"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Iniciar conversa
+                        <span>↗</span>
+                    </a>
+
+                </article>
+
+            </section>
+
+        </main>
+
+        <!-- RODAPÉ -->
+        <footer class="footer">
+
+            <div class="footer-brand">
+
+                <img
+                    src="../assets/logo_sem_fundo.png"
+                    alt="Logo DataPulse"
+                    loading="lazy"
+                >
+
+                <p>
+                    Seus dados, melhores decisões.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="">Início</a>
+                <a href="">Sobre</a>
+                <a href="">Soluções</a>
+                <a href="">Contato</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 DataPulse. Todos os direitos reservados.
+            </p>
+
+        </footer>
+
+    </div>
+
+</div>
+
+</body>
+</html>

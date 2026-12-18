@@ -1,0 +1,818 @@
+
+/* =========================================
+   DATA PULSE — PÁGINA DE CONTATO
+========================================= */
+
+
+/* CONTEÚDO PRINCIPAL */
+
+.contact-main {
+    min-height: calc(100vh - 62px);
+    padding-top: 12px;
+    padding-bottom: 60px;
+    background:
+        radial-gradient(
+            circle at 90% 5%,
+            rgba(160, 207, 255, .22),
+            transparent 30%
+        ),
+        linear-gradient(180deg, #f9fcff, #eff7ff);
+}
+
+
+/* =========================================
+   APRESENTAÇÃO — HERO
+========================================= */
+
+.contact-hero {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    min-height: 205px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+
+    overflow: hidden;
+}
+
+.contact-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 440px;
+    height: 220px;
+
+    right: -100px;
+    top: -90px;
+
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        rgba(8, 120, 232, .09),
+        rgba(25, 168, 239, .02)
+    );
+}
+
+.contact-hero-copy {
+    max-width: 760px;
+}
+
+.contact-hero .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    margin-bottom: 17px;
+
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.contact-hero h1 {
+    margin-bottom: 12px;
+
+    color: var(--navy);
+    font-size: clamp(34px, 4vw, 53px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.12;
+}
+
+.contact-hero h1 span {
+    color: #075fe0;
+}
+
+.contact-hero-copy > p {
+    max-width: 680px;
+
+    color: #405b7a;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+
+/* ILUSTRAÇÃO DOS BALÕES */
+
+.contact-hero-art {
+    position: relative;
+
+    flex: 0 0 230px;
+    height: 155px;
+    margin-left: 20px;
+}
+
+.chat-bubble {
+    position: absolute;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 24px;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.bubble-main {
+    z-index: 2;
+
+    top: 13px;
+    left: 12px;
+
+    width: 145px;
+    height: 105px;
+
+    color: white;
+
+    background: linear-gradient(
+        145deg,
+        #62b3ff,
+        #0878e8
+    );
+
+    box-shadow: 0 15px 30px rgba(8, 120, 232, .22);
+}
+
+.bubble-main::after {
+    content: "";
+
+    position: absolute;
+    bottom: -17px;
+    left: 20px;
+
+    width: 30px;
+    height: 30px;
+
+    background: #0878e8;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.bubble-secondary {
+    right: 0;
+    bottom: 7px;
+
+    width: 115px;
+    height: 82px;
+
+    color: #7dbfff;
+    background: #d7ebff;
+
+    opacity: .9;
+}
+
+
+/* =========================================
+   FORMULÁRIO
+========================================= */
+
+.contact-form-section {
+    padding-top: 5px;
+}
+
+.contact-form-card {
+    padding: 30px 34px;
+
+    border: 1px solid #d6e7f8;
+    border-radius: 18px;
+
+    background: rgba(255, 255, 255, .92);
+
+    box-shadow:
+        0 12px 32px rgba(12, 69, 124, .08),
+        0 2px 6px rgba(12, 69, 124, .03);
+
+    transition: box-shadow .25s ease;
+}
+
+.contact-form-card:hover {
+    box-shadow:
+        0 16px 38px rgba(12, 69, 124, .11);
+}
+
+
+/* CABEÇALHO DO FORMULÁRIO */
+
+.contact-form-heading {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    margin-bottom: 27px;
+}
+
+.form-icon {
+    display: grid;
+    flex: 0 0 58px;
+
+    width: 58px;
+    height: 58px;
+
+    place-items: center;
+
+    border-radius: 15px;
+
+    color: #075fe0;
+    background: linear-gradient(
+        145deg,
+        #e2f1ff,
+        #c8e4ff
+    );
+
+    font-size: 30px;
+}
+
+.contact-form-heading h2 {
+    margin-bottom: 6px;
+
+    color: var(--navy);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -.6px;
+}
+
+.contact-form-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ORGANIZAÇÃO DOS CAMPOS */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 19px 23px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 8px;
+}
+
+.form-full {
+    grid-column: 1 / -1;
+}
+
+
+/* LABELS */
+
+.form-group label {
+    color: #10294c;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-group label span {
+    color: #e53935;
+}
+
+
+/* INPUTS E SELECT */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    border: 1px solid #bdcde0;
+    border-radius: 10px;
+
+    outline: none;
+
+    color: #193653;
+    background: #fff;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+}
+
+.form-group input,
+.form-group select {
+    min-height: 49px;
+    padding: 0 15px;
+}
+
+.form-group textarea {
+    min-height: 125px;
+    padding: 14px 15px;
+
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #71849b;
+}
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group select:invalid {
+    color: #71849b;
+}
+
+
+/* EFEITO DE FOCO */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #0878e8;
+
+    background: #fcfeff;
+
+    box-shadow:
+        0 0 0 3px rgba(8, 120, 232, .11);
+}
+
+
+/* BOTÃO ENVIAR */
+
+.contact-submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 54px;
+
+    margin-top: 22px;
+    padding: 14px 20px;
+
+    border: none;
+    border-radius: 11px;
+
+    color: white;
+
+    background: linear-gradient(
+        105deg,
+        #075fe0,
+        #0878e8
+    );
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        filter .2s ease;
+}
+
+.contact-submit span {
+    font-size: 21px;
+}
+
+.contact-submit:hover {
+    transform: translateY(-2px);
+
+    filter: brightness(1.06);
+
+    box-shadow:
+        0 9px 20px rgba(8, 104, 222, .24);
+}
+
+.contact-submit:active {
+    transform: translateY(0);
+}
+
+.contact-submit:focus-visible {
+    outline: 3px solid rgba(8, 120, 232, .35);
+    outline-offset: 3px;
+}
+
+.form-feedback {
+    margin-top: 10px;
+
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+}
+
+
+/* =========================================
+   CARTÕES DE CONTATO
+========================================= */
+
+.contact-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+
+    padding-top: 30px;
+}
+
+
+/* ESTRUTURA DOS CARTÕES */
+
+.social-card {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    min-height: 145px;
+    padding: 23px;
+
+    overflow: hidden;
+
+    border: 1px solid #dceafa;
+    border-radius: 17px;
+
+    background: white;
+
+    box-shadow: 0 8px 22px rgba(12, 69, 124, .06);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.social-card::after {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    width: 180px;
+    height: 75px;
+
+    right: -25px;
+    bottom: -42px;
+
+    border-radius: 50%;
+
+    opacity: .7;
+    transform: rotate(-12deg);
+}
+
+.social-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 14px 30px rgba(12, 69, 124, .11);
+}
+
+
+/* INSTAGRAM */
+
+.instagram-card {
+    border-color: #e2d8fa;
+}
+
+.instagram-card::after {
+    background: linear-gradient(
+        90deg,
+        #f4e6ff,
+        #e8b7fa
+    );
+}
+
+.instagram-icon {
+    color: white;
+
+    background: linear-gradient(
+        145deg,
+        #833ab4,
+        #fd1d8b,
+        #fcb045
+    );
+}
+
+.instagram-button {
+    color: #075fe0;
+    border: 1px solid #075fe0;
+}
+
+.instagram-button:hover {
+    color: white;
+    background: #075fe0;
+}
+
+
+/* WHATSAPP */
+
+.whatsapp-card {
+    border-color: #d0eddf;
+}
+
+.whatsapp-card::after {
+    background: linear-gradient(
+        90deg,
+        #d8fbe6,
+        #a8f2c6
+    );
+}
+
+.whatsapp-icon {
+    color: white;
+    background: linear-gradient(
+        145deg,
+        #37e47b,
+        #00b957
+    );
+}
+
+.whatsapp-button {
+    color: #00a94f;
+    border: 1px solid #00b957;
+}
+
+.whatsapp-button:hover {
+    color: white;
+    background: #00b957;
+}
+
+
+/* ÍCONES SOCIAIS */
+
+.social-icon {
+    display: grid;
+    flex: 0 0 58px;
+
+    width: 58px;
+    height: 58px;
+
+    place-items: center;
+
+    border-radius: 15px;
+
+    font-size: 37px;
+    font-weight: 700;
+}
+
+.social-info {
+    position: relative;
+    z-index: 1;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.social-info h2 {
+    margin-bottom: 7px;
+
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.social-info p {
+    max-width: 260px;
+
+    color: #405b7a;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* BOTÕES SOCIAIS */
+
+.social-button {
+    position: relative;
+    z-index: 2;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+
+    flex: 0 0 auto;
+
+    min-height: 43px;
+    padding: 0 15px;
+
+    border-radius: 10px;
+
+    background: rgba(255,255,255,.85);
+
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+
+    transition:
+        color .2s ease,
+        background .2s ease,
+        transform .2s ease;
+}
+
+.social-button:hover {
+    transform: translateY(-2px);
+}
+
+.social-button span {
+    font-size: 16px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE — TABLETS
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .contact-hero-art {
+        flex-basis: 190px;
+        transform: scale(.85);
+        transform-origin: center right;
+    }
+
+    .social-card {
+        flex-wrap: wrap;
+        gap: 13px;
+    }
+
+    .social-button {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE — CELULARES
+========================================= */
+
+@media (max-width: 760px) {
+
+    .contact-main {
+        padding-top: 0;
+    }
+
+    .contact-hero {
+        min-height: 0;
+        padding-top: 35px;
+        padding-bottom: 20px;
+    }
+
+    .contact-hero-copy {
+        max-width: 100%;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(32px, 8vw, 43px);
+        letter-spacing: -1.5px;
+    }
+
+    .contact-hero-copy > p {
+        font-size: 13px;
+    }
+
+    .contact-hero-art {
+        display: none;
+    }
+
+    .contact-form-section {
+        padding-top: 10px;
+    }
+
+    .contact-form-card {
+        padding: 25px 22px;
+    }
+
+    .contact-form-heading {
+        gap: 13px;
+    }
+
+    .contact-form-heading h2 {
+        font-size: 19px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .form-full {
+        grid-column: auto;
+    }
+
+    .contact-options {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding-top: 22px;
+    }
+
+    .social-card {
+        flex-wrap: nowrap;
+        min-height: 125px;
+        padding: 19px;
+    }
+
+    .social-button {
+        width: auto;
+    }
+
+}
+
+
+/* =========================================
+   CELULARES PEQUENOS
+========================================= */
+
+@media (max-width: 480px) {
+
+    .contact-hero {
+        padding-top: 27px;
+    }
+
+    .contact-hero h1 {
+        font-size: 34px;
+    }
+
+    .contact-form-card {
+        padding: 21px 17px;
+        border-radius: 14px;
+    }
+
+    .form-icon {
+        flex-basis: 46px;
+        width: 46px;
+        height: 46px;
+        font-size: 25px;
+    }
+
+    .contact-form-heading h2 {
+        font-size: 17px;
+    }
+
+    .contact-form-heading p {
+        font-size: 11px;
+    }
+
+    .form-group input,
+    .form-group select {
+        min-height: 46px;
+        font-size: 13px;
+    }
+
+    .form-group textarea {
+        min-height: 115px;
+        font-size: 13px;
+    }
+
+    .contact-submit {
+        min-height: 49px;
+        font-size: 13px;
+    }
+
+    .social-card {
+        display: grid;
+        grid-template-columns: 48px 1fr;
+        gap: 12px;
+    }
+
+    .social-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 30px;
+    }
+
+    .social-info h2 {
+        font-size: 16px;
+    }
+
+    .social-info p {
+        font-size: 11px;
+    }
+
+    .social-button {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+}
+/* FEEDBACK DO FORMULÁRIO */
+
+.feedback-success {
+    color: #168447;
+    font-weight: 600;
+}
+
+.feedback-error {
+    color: #dc3545;
+    font-weight: 600;
+}
