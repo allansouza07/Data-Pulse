@@ -136,7 +136,7 @@ Estudante de ADS, com foco em análise de dados, desenvolvimento de soluções e
 Estudante de ADS, interessado em desenvolvimento de software, inteligência artificial, inovação e empreendedorismo.
 
 ### João Vitor Viana Osório
-Estudante de ADS e técnico em Informática para Internet, interessado no desenvolvimento de soluções tecnológicas.
+Estudante de ADS e técnico em Informática para Internet, interessado no desenvolvimento de soluções tecnológicas, análise de dados e inteligência artificial.
 
 ### Kennedy Kang’ethe Ng’ang’a
 Formado em Estatística e estudante de ADS, com experiência profissional nas áreas de análise de dados e inteligência artificial.
