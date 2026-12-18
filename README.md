@@ -23,7 +23,7 @@ O **Data Pulse** é um projeto voltado ao desenvolvimento de uma plataforma de B
 
 A solução busca permitir a centralização de informações provenientes de diferentes fontes, o acompanhamento de indicadores de desempenho e a identificação de oportunidades de melhoria por meio de dashboards interativos e análises automatizadas.
 
-O projeto também contempla o desenvolvimento de uma identidade visual e de uma interface institucional para apresentar a proposta, suas soluções e a equipe responsavel.
+O projeto também contempla o desenvolvimento de uma identidade visual e de uma interface institucional para apresentar a proposta, suas soluções e a equipe responsável.
 
 ## 🎯 Objetivos
 
