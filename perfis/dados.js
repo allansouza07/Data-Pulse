@@ -10,6 +10,7 @@ window.PERFIS = {
         instituicao: "IFSP",
 
         github: "https://github.com/allansouza07",
+        linkedin: "https://www.linkedin.com/in/allan-de-souza-2917622b9/",
 
         bio: [
             `É estudante de Análise e Desenvolvimento de Sistemas (ADS) no Instituto Federal de São Paulo (IFSP), com foco em tecnologia, análise de dados e desenvolvimento de soluções orientadas a dados. Possui interesse em transformar dados em informações estratégicas que auxiliem na tomada de decisões, otimização de processos e identificação de oportunidades de melhoria.`,
@@ -51,6 +52,10 @@ window.PERFIS = {
         curso: "Análise e Desenvolvimento de Sistemas",
         instituicao: "IFSP – Campus Guarulhos",
 
+        github: "https://github.com/IgorMzt",
+        linkedin:  "https://www.linkedin.com/in/igor-mazeti/",
+
+
         bio: [
             `Igor Mazeti de Oliveira tem 21 anos e é estudante de Análise e Desenvolvimento de Sistemas no IFSP – Campus Guarulhos. Tem grande interesse por tecnologia, inovação e desenvolvimento de soluções que facilitem o dia a dia das pessoas e contribuam para a transformação dos negócios.`,
             `Ao longo da sua trajetória acadêmica, vem buscando aprimorar seus conhecimentos por meio de estudos, cursos e projetos pessoais, principalmente nas áreas de desenvolvimento de software, inteligência artificial e empreendedorismo. Gosta de enfrentar novos desafios, aprender continuamente e transformar ideias em soluções práticas.`,
@@ -84,6 +89,8 @@ window.PERFIS = {
         cargo: "DESENVOLVEDOR FULL-STACK",
         curso: "Análise e Desenvolvimento de Sistemas",
         instituicao: "IFSP – Campus Guarulhos",
+        github: "https://github.com/joaovianaosorio",
+        linkedin:  "https://www.linkedin.com/in/joao-vitor-viana-osorio/",
 
         bio: [
             `João Vitor Viana Osório tem 21 anos e gostA de propor soluções tecnológicas que promovem facilidade e aprimoram a vida das pessoas. Conseguiu sua aprovação na Etec Parque Belém em 2021 e, posteriormente, obteve seu certificado de Técnico em Informática para Internet. Mais adiante, alcançou sua admissão no curso de Análise e Desenvolvimento de Sistemas no IFSP - Campus Guarulhos.`,
@@ -124,6 +131,9 @@ window.PERFIS = {
         cargo: "SUB-GESTOR DO SISTEMA",
         curso: "Análise e Desenvolvimento de Sistemas",
         instituicao: "IFSP – Campus Guarulhos",
+
+        github: "https://github.com/Ken-nedy-tech",
+        linkedin: "https://www.linkedin.com/in/kennedy-kangethe-9586a63a6/",
 
         bio: [
             `Kennedy Kang’ethe Ng’ang’a é natural do Quênia e tem grande interesse por tecnologia, inovação e análise de dados. Formou-se em Estatística pela Universidade de Embu, no Quênia, em 2021. Em 2025, veio ao Brasil para estudar a língua portuguesa na Universidade Federal do Rio de Janeiro (UFRJ) e, em 2026, ingressou no curso de Análise e Desenvolvimento de Sistemas no IFSP – Campus Guarulhos.`,

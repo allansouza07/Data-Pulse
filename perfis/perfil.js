@@ -15,8 +15,37 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
     }
 
-    // Aplica a identidade visual individual.
+    // Identidade visual individual.
     main.classList.add(`perfil-${dados.cor}`);
+
+    // Redes sociais.
+    const redesSociais = [
+        {
+            nome: "GitHub",
+            link: dados.github,
+            icone: "fa-brands fa-github"
+        },
+        {
+            nome: "LinkedIn",
+            link: dados.linkedin,
+            icone: "fa-brands fa-linkedin-in"
+        }
+    ];
+
+    const socialsHTML = redesSociais
+        .filter(rede => rede.link && rede.link.trim() !== "")
+        .map(rede => `
+            <a
+                href="${rede.link}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                title="${rede.nome}"
+                aria-label="${rede.nome}"
+            >
+                <i class="${rede.icone}" aria-hidden="true"></i>
+            </a>
+        `).join("");
 
     // Cabeçalho de identificação.
     const cabecalho = `
@@ -42,18 +71,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 <h1>${dados.nome}</h1>
 
-                <span class="profile-role">
-                    
-                </span>
+                <span class="profile-role"></span>
 
                 <div class="profile-socials">
-                    ${dados.github ? `
-                        <a href="${dados.github}"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    ` : ""}
+                    ${socialsHTML}
                 </div>
 
             </div>
